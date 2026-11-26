@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+body {
+    background-image: url(./gul.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+}
+div {
+    width: 600px;
+    padding: 30px;
+    margin: 100px auto 68px ;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    border-radius: 10px;
+}
+h1 {
+    color: white;
+    font-size: 32px;
+}
+label {
+    font-size: 24px;
+    color: white;
+}
+input {
+padding:   10px  20px;
+outline: none;
+font-size: 16px;
+}
+button {
+    background-color:#2563eb ;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #2563eb;
+    cursor: pointer;
+    border-radius: 5px;
+    color: white;
+    transition: cubic-bezier(0.23, 1, 0.320, 1);
+}
+button:hover {
+    background-color: white;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+    
+}
